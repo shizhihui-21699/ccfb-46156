@@ -1,0 +1,10 @@
+[warn] /Users/shizhihui/ccfb/runs/46156/workspace/src/main/scala/tcgateway/Legacy.scala:37:18: non-variable type argument tcgateway.Role.Admin in type pattern List[tcgateway.Role.Admin] (the underlying of List[tcgateway.Role.Admin]) is unchecked since it is eliminated by erasure
+[warn]     case admins: List[Role.Admin]    => Clearance.Full    // 命中一切 List,含 Nil
+[warn]                  ^
+[warn] /Users/shizhihui/ccfb/runs/46156/workspace/src/main/scala/tcgateway/Legacy.scala:38:15: non-variable type argument tcgateway.Role.Operator in type pattern List[tcgateway.Role.Operator] (the underlying of List[tcgateway.Role.Operator]) is unchecked since it is eliminated by erasure
+[warn]     case ops: List[Role.Operator]    => Clearance.Limited // 死分支,永远到不了
+[warn]               ^
+[warn] /Users/shizhihui/ccfb/runs/46156/workspace/src/main/scala/tcgateway/Legacy.scala:38:51: unreachable code
+[warn]     case ops: List[Role.Operator]    => Clearance.Limited // 死分支,永远到不了
+[warn]                                                   ^
+[warn] three warnings found

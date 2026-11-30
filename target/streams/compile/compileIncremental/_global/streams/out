@@ -1,0 +1,6 @@
+[debug] [zinc] IncrementalCompile -----------
+[debug] IncrementalCompile.incrementalCompile
+[debug] previous = Stamps for: 102 products, 8 sources, 1 libraries
+[debug] current source = Set(${BASE}/src/main/scala/tcgateway/Executor.scala, ${BASE}/src/main/scala/tcgateway/Decode.scala, ${BASE}/src/main/scala/tcgateway/Main.scala, ${BASE}/src/main/scala/tcgateway/CommandCodec.scala, ${BASE}/src/main/scala/tcgateway/Legacy.scala, ${BASE}/src/main/scala/tcgateway/Model.scala, ${BASE}/src/main/scala/tcgateway/Json.scala, ${BASE}/src/main/scala/tcgateway/Authz.scala)
+[debug] > initialChanges = InitialChanges(Changes(added = Set(), removed = Set(), changed = Set(), unmodified = ...),Set(),Set(),API Changes: Set())
+[debug] No changes

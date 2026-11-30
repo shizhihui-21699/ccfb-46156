@@ -1,0 +1,13 @@
+[debug] Created transactional ClassFileManager with tempDir = /Users/shizhihui/ccfb/runs/46156/workspace/target/scala-2.13/test-classes.bak
+[debug] About to delete class files:
+[debug] We backup class files:
+[debug] Created transactional ClassFileManager with tempDir = /Users/shizhihui/ccfb/runs/46156/workspace/target/scala-2.13/test-classes.bak
+[debug] About to delete class files:
+[debug] We backup class files:
+[debug] Registering generated classes:
+[debug] 	PrivilegeMatchers$.class
+[debug] 	GoldenSpec.class
+[debug] 	PrivilegeMatchers.class
+[debug] 	PerfSpec.class
+[debug] 	AdversarialSpec.class
+[debug] Removing the temporary directory used for backing up class files: /Users/shizhihui/ccfb/runs/46156/workspace/target/scala-2.13/test-classes.bak

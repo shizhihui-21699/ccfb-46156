@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<testsuite hostname="192.168.1.161" name="tcgateway.AdversarialSpec" tests="23" errors="0" failures="0" skipped="0" time="0.029" timestamp="2026-12-01T00:35:03">
+          <properties>
+      <property name="java.specification.version" value="21"/><property name="sun.jnu.encoding" value="UTF-8"/><property name="sun.arch.data.model" value="64"/><property name="java.vendor.url" value="https://github.com/Homebrew/homebrew-core/issues"/><property name="sun.boot.library.path" value="/opt/homebrew/Cellar/openjdk@21/21.0.13.1/libexec/openjdk.jdk/Contents/Home/lib"/><property name="sun.java.command" value="/opt/homebrew/Cellar/sbt/2.1.0/libexec/bin/sbt-launch.jar test"/><property name="jdk.debug" value="release"/><property name="java.specification.vendor" value="Oracle Corporation"/><property name="java.version.date" value="2026-11-17"/><property name="java.home" value="/opt/homebrew/Cellar/openjdk@21/21.0.13.1/libexec/openjdk.jdk/Contents/Home"/><property name="file.separator" value="/"/><property name="java.vm.compressedOopsMode" value="Zero based"/><property name="line.separator" value="
+"/><property name="java.vm.specification.vendor" value="Oracle Corporation"/><property name="java.specification.name" value="Java Platform API Specification"/><property name="user.script" value="Hans"/><property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/><property name="java.runtime.version" value="21.0.13.1"/><property name="user.name" value="shizhihui"/><property name="log4j.ignoreTCL" value="true"/><property name="file.encoding" value="UTF-8"/><property name="java.vendor.version" value="Homebrew"/><property name="java.io.tmpdir" value="/var/folders/1s/gym9qqyx0b51fx91c0mfpt180000gn/T/"/><property name="java.version" value="21.0.13.1"/><property name="java.vm.specification.name" value="Java Virtual Machine Specification"/><property name="native.encoding" value="UTF-8"/><property name="java.library.path" value="/Users/shizhihui/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/><property name="stderr.encoding" value="UTF-8"/><property name="java.vendor" value="Homebrew"/><property name="scala.ext.dirs" value="/Users/shizhihui/Library/Caches/sbt/rt/java9-rt-ext-homebrew_21_0_13_1"/><property name="sun.io.unicode.encoding" value="UnicodeBig"/><property name="java.class.path" value="/opt/homebrew/Cellar/sbt/2.1.0/libexec/bin/sbt-launch.jar"/><property name="java.vm.vendor" value="Homebrew"/><property name="jline.shutdownhook" value="false"/><property name="user.timezone" value="Asia/Shanghai"/><property name="java.vm.specification.version" value="21"/><property name="os.name" value="Mac OS X"/><property name="sun.java.launcher" value="SUN_STANDARD"/><property name="user.country" value="CN"/><property name="sun.cpu.endian" value="little"/><property name="user.home" value="/Users/shizhihui"/><property name="user.language" value="zh"/><property name="sbt.script" value="/opt/homebrew/Cellar/sbt/2.1.0/libexec/bin/sbt"/><property name="sbt.ipcsocket.tmpdir" value="/var/folders/1s/gym9qqyx0b51fx91c0mfpt180000gn/T/.sbtc6799caa/ipcsocket"/><property name="swoval.tmpdir" value="/var/folders/1s/gym9qqyx0b51fx91c0mfpt180000gn/T/.sbtc6799caa/swoval"/><property name="apple.awt.application.name" value="Boot"/><property name="jline.esc.timeout" value="0"/><property name="stdout.encoding" value="UTF-8"/><property name="path.separator" value=":"/><property name="os.version" value="26.5.1"/><property name="jna.nosys" value="true"/><property name="java.runtime.name" value="OpenJDK Runtime Environment"/><property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/><property name="java.vendor.url.bug" value="https://github.com/Homebrew/homebrew-core/issues"/><property name="user.dir" value="/Users/shizhihui/ccfb/runs/46156/workspace"/><property name="os.arch" value="aarch64"/><property name="java.vm.info" value="mixed mode, sharing"/><property name="java.vm.version" value="21.0.13.1"/><property name="java.class.version" value="65.0"/>
+    </properties>
+          <testcase classname="tcgateway.AdversarialSpec" name="渗透核心用例:空角色列表不得获得轨道机动权限" time="0.016">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="空角色列表对任何指令类型都不得命中管理员分支" time="0.001">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="普通操作员(非空列表)不得获得轨道机动权限" time="0.002">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="观察员无任何执行权限" time="0.0">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="地面操作员只能 housekeeping,不能载荷任务、不能轨道机动" time="0.001">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="未知角色 token 严格拒绝(fail-closed),不静默提权" time="0.0">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="混合 token 中夹带一个未知 token,整体拒绝" time="0.0">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="RoleBus:Any 边界上的角色列表做逐元素运行时判定" time="0.0">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="嵌套可选字段:缺失 / null / 类型错误 三种形态严格区分" time="0.001">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="再嵌套一层:fallback_window 类型错误拒绝,合法窗口通过" time="0.002">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="联合类型:未知 recovery mode 拒绝,不静默降级为 SafeHold" time="0.0">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="联合类型:retarget 目标为数组成员非法时拒绝;遗留实现抛 ClassCastException" time="0.001">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="联合类型:retarget 空星座 / 非法星号 / 字符串与数组两种合法形态" time="0.001">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="联合类型:manual_override 的 operator 与 expires 严格校验" time="0.0">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="delta_v 物理界:超界 / 非有限 / 非数字 全部拒绝" time="0.0">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="burn_epoch 必须为正整数:负数 / 小数 / 字符串 拒绝" time="0.0">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="sat_id 格式校验:非法星号拒绝" time="0.001">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="未知字段拒绝(严格模式),防止走私隐藏参数" time="0.0">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="未知指令类型拒绝" time="0.0">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="priority 范围与类型:0 / 6 / 字符串 拒绝,1..5 合法,缺省合法" time="0.001">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="instrument / subsystem 白名单校验" time="0.0">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="畸形 JSON 与截断报文拒绝,不抛异常" time="0.001">
+                      
+                    </testcase><testcase classname="tcgateway.AdversarialSpec" name="编解码互逆:所有指令变体 round-trip" time="0.001">
+                      
+                    </testcase>
+          <system-out><![CDATA[]]></system-out>
+          <system-err><![CDATA[]]></system-err>
+        </testsuite>

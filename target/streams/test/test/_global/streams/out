@@ -1,0 +1,44 @@
+[debug] Running TaskDef(tcgateway.AdversarialSpec, org.scalatest.tools.Framework$$anon$1@26645f91, false, [SuiteSelector])
+[debug] Running TaskDef(tcgateway.PerfSpec, org.scalatest.tools.Framework$$anon$1@26645f91, false, [SuiteSelector])
+[debug] Running TaskDef(tcgateway.GoldenSpec, org.scalatest.tools.Framework$$anon$1@26645f91, false, [SuiteSelector])
+[info] GoldenSpec:
+[info] - 2000 条合法指令:新旧流水线逐步结果完全一致
+[info] - 事件流逐条一致(顺序、序号、内容)
+[info] AdversarialSpec:
+[info] - 渗透核心用例:空角色列表不得获得轨道机动权限
+[info] - 空角色列表对任何指令类型都不得命中管理员分支
+[info] - 普通操作员(非空列表)不得获得轨道机动权限
+[info] - 观察员无任何执行权限
+[info] - 地面操作员只能 housekeeping,不能载荷任务、不能轨道机动
+[info] - 未知角色 token 严格拒绝(fail-closed),不静默提权
+[info] - 混合 token 中夹带一个未知 token,整体拒绝
+[info] - RoleBus:Any 边界上的角色列表做逐元素运行时判定
+[info] - 嵌套可选字段:缺失 / null / 类型错误 三种形态严格区分
+[info] - 再嵌套一层:fallback_window 类型错误拒绝,合法窗口通过
+[info] - 联合类型:未知 recovery mode 拒绝,不静默降级为 SafeHold
+[info] - 联合类型:retarget 目标为数组成员非法时拒绝;遗留实现抛 ClassCastException
+[info] - 联合类型:retarget 空星座 / 非法星号 / 字符串与数组两种合法形态
+[info] - 联合类型:manual_override 的 operator 与 expires 严格校验
+[info] - delta_v 物理界:超界 / 非有限 / 非数字 全部拒绝
+[info] - burn_epoch 必须为正整数:负数 / 小数 / 字符串 拒绝
+[info] - sat_id 格式校验:非法星号拒绝
+[info] - 未知字段拒绝(严格模式),防止走私隐藏参数
+[info] - 未知指令类型拒绝
+[info] - priority 范围与类型:0 / 6 / 字符串 拒绝,1..5 合法,缺省合法
+[info] - instrument / subsystem 白名单校验
+[info] - 畸形 JSON 与截断报文拒绝,不抛异常
+[info] - 编解码互逆:所有指令变体 round-trip
+[info] PerfSpec:
+[info] - 授权层吞吐不低于遗留实现,且绝对吞吐远超过境窗口需求
+[info]   + legacy: 585,122 ops/s, modern: 571,594 ops/s 
+[info] - 纯授权判定(位图)吞吐:千万次级/秒
+[info]   + authorize: 303,258,114 ops/s 
+[info] Run completed in 1 second, 476 milliseconds.
+[info] Total number of tests run: 27
+[info] Suites: completed 3, aborted 0
+[info] Tests: succeeded 27, failed 0, canceled 0, ignored 0, pending 0
+[info] All tests passed.
+[debug] Passed tests:
+[debug] 	tcgateway.PerfSpec
+[debug] 	tcgateway.GoldenSpec
+[debug] 	tcgateway.AdversarialSpec
